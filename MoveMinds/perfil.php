@@ -338,10 +338,10 @@ $ligacao->close();
         <div class="menu-header"> <span class="logo-menu">Move Minds</span> <span id="close-menu-btn" class="close-menu-btn">&times;</span> </div>
         <nav>
             <ul>
-                <li><a href="home.html"><i class="fas fa-home"></i>Início</a></li>
+                <li><a href="home.php"><i class="fas fa-home"></i>Início</a></li>
                 <li><a href="shop.html"><i class="fas fa-rocket"></i>Planos</a></li>
                 <li><a href="shop.html"><i class="fas fa-shopping-bag"></i>Produtos</a></li>
-                <li><a href="progresso.html"><i class="fas fa-chart-line"></i>Progresso</a></li>
+                <li><a href="progresso.php"><i class="fas fa-chart-line"></i>Progresso</a></li>
                 <li><a href="carrinho.php"><i class="fas fa-shopping-cart"></i>Carrinho <span id="menu-cart-badge" class="cart-badge">0</span></a></li>
                 <li><a href="perfil.php"><i class="fas fa-user-circle"></i>Perfil</a></li>
                 <li><a href="config.php"><i class="fas fa-cog"></i>Configurações</a></li>
@@ -415,8 +415,8 @@ $ligacao->close();
         </div>
         
         <footer class="footer-nav"> 
-            <a href="home.html" class="nav-item" data-target="inicio"> <i class="fas fa-home"></i> <span>Início</span> </a> 
-            <a href="progresso.html" class="nav-item" data-target="progresso"> <i class="fas fa-chart-line"></i> <span>Progresso</span> </a> 
+            <a href="home.php" class="nav-item" data-target="inicio"> <i class="fas fa-home"></i> <span>Início</span> </a> 
+            <a href="progresso.php" class="nav-item" data-target="progresso"> <i class="fas fa-chart-line"></i> <span>Progresso</span> </a> 
             <a href="shop.html" class="nav-item" data-target="loja"> <i class="fas fa-shopping-bag"></i> <span>Loja</span> </a> 
             <a href="config.php" class="nav-item" data-target="configuracoes"> <i class="fas fa-cog"></i> <span>Configurações</span> </a> 
             <a href="perfil.php" class="nav-item special-item active" data-target="perfil"> 

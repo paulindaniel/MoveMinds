@@ -118,7 +118,7 @@ $products = [
         </div>
         
         <footer class="footer-nav"> 
-            <a href="inicio.php" class="nav-item"> <i class="fas fa-home"></i> <span>Início</span> </a> 
+            <a href="home.php" class="nav-item"> <i class="fas fa-home"></i> <span>Início</span> </a> 
             <a href="progresso.php" class="nav-item"> <i class="fas fa-chart-line"></i> <span>Progresso</span> </a> 
             <a href="loja.php" class="nav-item special-item active"> <div class="icon-wrapper"><i class="fas fa-shopping-bag"></i></div> <span>Loja</span> </a> 
             <a href="config.php" class="nav-item"> <i class="fas fa-cog"></i> <span>Configurações</span> </a> 

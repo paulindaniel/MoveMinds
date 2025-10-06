@@ -42,7 +42,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                     $_SESSION['nickname'] = $utilizador['nickname'];
                     
                     // Redireciona para a página inicial
-                    header("Location: home.html");
+                    header("Location: home.php");
                     exit();
                 } else {
                     $error_message = 'E-mail ou Senha incorretos.';
